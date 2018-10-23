@@ -9,7 +9,11 @@ Welcome to the hikey960-aosp-optee wiki!
 
 # Create build environment
 
-`$ repo init -u https://github.com/bsupiot/hikey960-aosp-optee/###### -b master`  
+`$ repo init -u https://android.googlesource.com/platform/manifest -b master`  
+
+Copy the default.xml of this repository in _".repo/manifests/"_  
+
+`$ cp default.xml .repo/manifests/default.xml`  
 `$ repo sync -j24`
 
 Apply all patches
