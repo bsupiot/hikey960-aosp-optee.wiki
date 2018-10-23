@@ -1,11 +1,11 @@
 Welcome to the hikey960-aosp-optee wiki!
 
-[1. Create build environment](https://github.com/bsupiot/hikey960-aosp-optee/wiki/_new#create-build-environment)  
-[2. Build ARM-Trusted-Firmware](https://github.com/bsupiot/hikey960-aosp-optee/wiki/_new#build-arm-trusted-firmware)  
-[3. Build Hikey960 AOSP kernel](https://github.com/bsupiot/hikey960-aosp-optee/wiki/_new#build-hikey960-aosp-kernel)  
-[4. Build AOSP + OP-TEE](https://github.com/bsupiot/hikey960-aosp-optee/wiki/_new#build-aosp--op-tee)  
-[5. Flash images](https://github.com/bsupiot/hikey960-aosp-optee/wiki/_new#flash-images)  
-[6. Known issues](https://github.com/bsupiot/hikey960-aosp-optee/wiki/_new#known-issues)  
+[1. Create build environment](https://github.com/bsupiot/hikey960-aosp-optee/wiki#create-build-environment)  
+[2. Build ARM-Trusted-Firmware](https://github.com/bsupiot/hikey960-aosp-optee/wiki#build-arm-trusted-firmware)  
+[3. Build Hikey960 AOSP kernel](https://github.com/bsupiot/hikey960-aosp-optee/wiki#build-hikey960-aosp-kernel)  
+[4. Build AOSP + OP-TEE](https://github.com/bsupiot/hikey960-aosp-optee/wiki#build-aosp--op-tee)  
+[5. Flash images](https://github.com/bsupiot/hikey960-aosp-optee/wiki#flash-images)  
+[6. Known issues](https://github.com/bsupiot/hikey960-aosp-optee/wiki#known-issues)  
 
 # Create build environment
 
