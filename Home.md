@@ -84,7 +84,7 @@ Directory _"out/target/product/hikey960"_:
 - vendor.img
 - system.img 
 
-Now create a file name config with the following content:
+Now create a file named _"config"_ with the following content:
 
 >./hisi-sec_usb_xloader.img 0x00020000  
 ./hisi-sec_uce_boot.img 0x6A908000  
