@@ -14,8 +14,13 @@ Welcome to the hikey960-aosp-optee wiki!
 
 Apply all patches
 
-**Note** : If your board has 3GB RAM change `CFG_DRAM_SIZE_GB=4` in _"plat-hikey/conf.mk"_ to `CFG_DRAM_SIZE_GB=3`
+**Note** : If your board has 3GB RAM change `CFG_DRAM_SIZE_GB=4` in _"plat-hikey/conf.mk"_ to `CFG_DRAM_SIZE_GB=3`  
 
+In _"optee/ATF/tools-images-hikey960"_ create a directory named _"toolchains"_  
+
+Download and uncompress the following toolchain in the previous directory : 
+- [aarch64-linux-gnu](https://releases.linaro.org/components/toolchain/binaries/6.4-2017.08/aarch64-linux-gnu/gcc-linaro-6.4.1-2017.08-x86_64_aarch64-linux-gnu.tar.xz)
+- [arm-linux-gnueabihf](https://releases.linaro.org/components/toolchain/binaries/6.4-2017.08/arm-linux-gnueabihf/gcc-linaro-6.4.1-2017.08-x86_64_arm-linux-gnueabihf.tar.xz)
 # Build ARM-Trusted-Firmware
 
 Go to the directory _"optee/ATF/tools-images-hikey960"_
