@@ -14,6 +14,8 @@ Welcome to the hikey960-aosp-optee wiki!
 
 Apply all patches
 
+**Note** : If your board has 3GB RAM change `CFG_DRAM_SIZE_GB=4` in _"plat-hikey/conf.mk"_ to `CFG_DRAM_SIZE_GB=3`
+
 # Build ARM-Trusted-Firmware
 
 Go to the directory _"optee/ATF/tools-images-hikey960"_
