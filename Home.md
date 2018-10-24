@@ -18,6 +18,11 @@ Copy the default.xml of this repository in _".repo/manifests/"_
 
 Apply all patches
 
+Go to the root of your environment
+
+Set environment variables : `$ source build/envsetup.sh`  
+Choose the target : `$ lunch hikey960-userdebug`
+
 **Note** : If your board has 3GB RAM change `CFG_DRAM_SIZE_GB=4` in _"plat-hikey/conf.mk"_ to `CFG_DRAM_SIZE_GB=3`  
 
 In _"optee/ATF/tools-images-hikey960"_ create a directory named _"toolchains"_  
@@ -46,10 +51,7 @@ Then copy _"arch/arm64/boot/Image.gz-dtb"_ in _"device/linaro/hikey-kernel"_ wit
 
 # Build AOSP + OP-TEE
 
-Go to the root of your environment
-
-Set environment variable : `$ source build/envsetup.sh`  
-Choose the target : `$ lunch hikey960-userdebug`
+Go to the root of your environment  
 
 For the first build comment the following line in _"device/linaro/hikey/device-common.mk"_:
 >    $(call inherit-product-if-exists, device/linaro/hikey/optee-packages.mk)
