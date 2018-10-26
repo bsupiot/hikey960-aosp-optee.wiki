@@ -16,7 +16,11 @@ Copy the default.xml of this repository in _".repo/manifests/"_
 `$ cp default.xml .repo/manifests/default.xml`  
 `$ repo sync -j24`
 
-Apply all patches
+Apply all patches:  
+
+* _"optee_os_patch.diff"_    in  _"optee/optee_os/core/arch/arm/plat-hikey"_  
+* _"aosp_optee_patch.diff"_  in  _"device/linaro/hikey"_  
+* _"atf_script_patch.diff"_  in  _"optee/ATF/tools-images-hikey960"_  
 
 Go to the root of your environment
 
