@@ -62,6 +62,10 @@ At the end of the build, uncomment the previous line.
 
 `$ make -j32 CFG_SECTORS_TA_MGMT_PTA=y CFG_SECURE_DATA_PATH=y`  
 
+Known build error :  
+* `undefined symbol: install_ta_runner_cmd_parser`
+ solving it by changing -j32 to -j1.
+
 # Flash images
 
 Get all the following files and move them in the same directory.
