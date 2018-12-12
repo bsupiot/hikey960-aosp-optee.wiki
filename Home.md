@@ -134,4 +134,9 @@ Create /data/tee with rights 0777, shell, shell
 Create /data/tee/optee_armtz with rights 0777, shell, shell  
 
 - USB3.0 doesn't work
+
+Solution:
+
+The USB-A cannot operate when the USB-C is connected. So disconnect him !
+
 - SEPolicy doesn't apply
